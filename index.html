@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://YOUR_PROJECT_REF.supabase.co; img-src 'self' data: https://YOUR_PROJECT_REF.supabase.co;"
+  />
+  <title>Career Path Survey</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+      <svg id="themeIcon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+      <span id="themeLabel">Dark mode</span>
+    </button>
+
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div style="margin-bottom:14px;">
+            <img class="brand-logo" src="koachlogo.png" alt="Koach logo" />
+            <div class="brand">
+              <div>
+                <h1>Career Path Survey</h1>
+                <div class="muted">Confidential survey</div>
+              </div>
+            </div>
+          </div>
+          <div class="pill">5–7 minutes</div>
+          <h2>Help us understand how students think through major and career uncertainty.</h2>
+          <p>This survey asks about your academic path, moments of doubt, what support felt useful, and how privacy shapes the way you look for career guidance.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="subtle">Questions</div><div class="kpi-value">22</div></div>
+          <div class="stat"><div class="subtle">Format</div><div class="kpi-value">Mixed</div></div>
+        </div>
+      </div>
+    </section>
+
+    <form id="surveyForm"></form>
+
+    <div class="panel">
+      <div class="status" id="formStatus">Ready. Please complete the survey below.</div>
+      <div class="export-btn-row">
+        <button class="button primary" id="submitBtn" type="submit" form="surveyForm">Submit survey</button>
+        <button class="button" id="clearFormBtn" type="button">Clear form</button>
+      </div>
+      <div class="footer-note">
+        Please answer as honestly as you can. Your responses will help improve future career decision tools.
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
